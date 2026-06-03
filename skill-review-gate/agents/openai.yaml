@@ -1,0 +1,7 @@
+interface:
+  display_name: "Skill Review Gate"
+  short_description: "用 skill-creator 审核 skill 并先给最小修改方案"
+  default_prompt: "Use $skill-review-gate to review this skill with skill-creator and propose a minimal change plan before editing."
+
+policy:
+  allow_implicit_invocation: true
